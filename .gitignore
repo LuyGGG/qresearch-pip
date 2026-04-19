@@ -1,0 +1,8 @@
+venv/
+env/
+
+.env
+saved_research/
+
+__pycache__/
+*.pyc
